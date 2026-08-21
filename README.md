@@ -72,4 +72,20 @@ see `scripts/dev.sh`
 
 see `framework_overview.md`, it contains the information you needed to add a new task. Also, it can help you better understand the structure of this evaluation benchmark.
 
+# Shopping Toolbox
 
+A monorepo of shopping utilities (coupons, discounts, loyalty, pricing, product comparison, reviews, cart, wishlist) under active development.
+
+### 📝 Complete TODO List
+
+- [ ] **tasks/fan/coupon-manager/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/discount-calculator/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/loyalty-program/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/price-tracker/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/product-comparator/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/review-aggregator/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/shopping-cart/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **tasks/fan/wishlist-manager/evaluation/main.py:4** - Implement actual evaluation logic
+- [ ] **utils/mcp/stdio2sse_server.py:29** - 这里其实可以换成任意stdio命令，从而实现stdio->sse的转换，从而实现任意mcp server的sse化
+- [ ] **utils/roles/context_managed_runner.py:258** - 现在相当于我们扔掉了pre_step_items和new_step_items，直接用all_seq_items
+- [ ] **utils/roles/context_managed_runner.py:374** - implement this
